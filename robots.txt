@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /cart/
+Sitemap: https://oshatrade.github.io/sitemap.xml

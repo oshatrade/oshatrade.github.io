@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quote list — Osha Trade</title>
+<meta name="description" content="Build a quote list of Osha Trade models and send it on WhatsApp. No online payment; we reply with price and availability.">
+<meta name="robots" content="index,follow">
+<link rel="alternate" hreflang="en" href="https://oshatrade.github.io/en/">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="stylesheet" href="/assets/style.css?v=57fc1975">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
+
+</head>
+<body>
+<header class="site-head"><div class="wrap head-shell">
+  <div class="head-top">
+    <span class="ht-l">Wholesale supply for dealers, distributors and contractors — Bab El Louk, Downtown Cairo</span>
+    <span class="ht-r">
+      <a href="tel:01015777945" dir="ltr">01015777945</a>
+      <a class="ht-wa" href="https://wa.me/201015777945" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="ht-lang" href="/" hreflang="ar" lang="ar">العربية</a>
+    </span>
+  </div>
+  <div class="head-in">
+    <a class="brandmark" href="/en/"><img src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="132" height="34"></a>
+    <nav class="nav">
+      <a href="/en/">Home</a>
+      <a href="/en/brands/">Brands</a>
+      <a href="/models/">All models</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <form class="searchbox" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
+      <button type="submit" aria-label="Search">Search</button>
+    </form>
+    <a class="cart-link" href="/en/cart/">Quote list <span class="cart-count" data-n="0">0</span></a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" data-burger>
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="mobile-menu" data-menu>
+    <a href="/en/">Home</a>
+    <a href="/en/brands/">Brands</a>
+    <a href="/models/">All models</a>
+    <a href="/en/cart/">Quote list</a>
+    <a href="/contact/">Contact</a>
+    <form class="mm-search" action="/models/" method="get" role="search">
+      <input type="search" name="q" placeholder="Model code" aria-label="Search by model code">
+      <button type="submit">Search</button>
+    </form>
+    <a class="mm-wa" href="https://wa.me/201015777945" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </nav>
+</div></header>
+<main>
+
+<section class="block" style="border-bottom:0"><div class="wrap">
+  <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>Quote list</span></nav>
+  <div class="page-head"><h1>Quote list</h1>
+  <p>Add the models and quantities, then send the list on WhatsApp — no online payment, we reply with price and availability.</p></div>
+  <div class="cart-wrap" id="cart-body">
+    <div>
+      <div class="cart-list" id="cart-list"></div>
+      <p class="small muted" style="margin-top:14px">The list is saved on your device — close the page and come back and the models are still here.</p>
+    </div>
+    <aside class="summary">
+      <h2>Request a quotation</h2>
+      <div class="line"><span>Models</span><b id="sum-models">0</b></div>
+      <div class="line"><span>Total pieces</span><b id="sum-qty">0</b></div>
+      <div class="line" id="sum-total-line"><span>Total</span><b id="sum-total">On request</b></div>
+      <div class="field" style="margin-top:14px"><label for="cust-name">Name</label><input id="cust-name" type="text" placeholder="Your name or shop name" autocomplete="name"></div>
+      <div class="field"><label for="cust-phone">Mobile number</label><input id="cust-phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"><span class="field-err" id="err-phone"></span></div>
+      <div class="field"><label for="cust-addr">Address</label><textarea id="cust-addr" rows="2" placeholder="Governorate — city — street" autocomplete="street-address"></textarea><span class="field-err" id="err-addr"></span></div>
+      <div class="field"><label>Payment method</label>
+        <div class="pay-opts">
+          <label class="pay-opt"><input type="radio" name="pay" value="Cash on delivery"><span>Cash on delivery</span></label>
+          <label class="pay-opt"><input type="radio" name="pay" value="Vodafone Cash"><span>Vodafone Cash</span></label>
+          <label class="pay-opt"><input type="radio" name="pay" value="InstaPay"><span>InstaPay</span></label>
+        </div><span class="field-err" id="err-pay"></span></div>
+      <div class="field"><label for="cust-note">Notes (optional)</label><textarea id="cust-note" rows="2" placeholder="For example: 8 cameras and an 8-channel recorder"></textarea></div>
+      <div class="quote-preview"><div class="qp-head">Message to be sent</div><pre id="quote-text"></pre></div>
+      <button class="btn btn-primary btn-block" id="send-wa" type="button">Send the quote request on WhatsApp</button>
+      <button class="btn btn-ghost btn-block" id="copy-quote" type="button">Copy the message</button>
+      <p class="small muted" style="margin-top:12px">No online payment — we reply with price and availability on the same number.</p>
+    </aside>
+  </div>
+  <div id="cart-empty" style="display:none;padding-bottom:70px">
+    <div class="empty"><h2>Your list is empty</h2><p>Pick a model from the catalogue and press “Add to list”.</p>
+    <p style="margin-top:16px"><a class="btn btn-primary" href="/en/brands/">Browse the catalogue</a></p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <img class="foot-logo" src="/assets/img/logo-en-white.svg" alt="Osha Trade" width="150" height="38">
+      <p class="small muted">CCTV and security systems supply — wholesale for dealers, distributors and contractors.</p>
+    </div>
+    <div>
+      <h4>Catalogue</h4>
+      <a href="/en/brands/">All brands</a>
+      <a href="/models/">All models</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="tel:01015777945" dir="ltr">01015777945</a>
+      <a href="https://wa.me/201015777945" target="_blank" rel="noopener">WhatsApp</a>
+      <span class="small muted">Bab El Louk, Downtown Cairo, Egypt</span>
+    </div>
+  </div>
+  <div class="foot-bot"><span>© 2026 Osha Trade</span><span>Prices on request — we reply with a written quotation.</span></div>
+</div></footer>
+<script src="/assets/app.js?v=57fc1975"></script>
+</body>
+</html>
