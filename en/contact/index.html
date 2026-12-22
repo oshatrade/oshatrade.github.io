@@ -8,7 +8,7 @@
 <meta name="robots" content="index,follow">
 <link rel="alternate" hreflang="en" href="https://oshatrade.github.io/en/">
 <link rel="icon" href="/assets/img/favicon.png">
-<link rel="stylesheet" href="/assets/style.css?v=57fc1975">
+<link rel="stylesheet" href="/assets/style.css?v=a5d11519">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
 
@@ -31,7 +31,7 @@
       <a href="/models/">All models</a>
       <a href="/contact/">Contact</a>
     </nav>
-    <form class="searchbox" action="/models/" method="get" role="search">
+    <form class="searchbox" action="/en/models/" method="get" role="search">
       <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
       <button type="submit" aria-label="Search">Search</button>
     </form>
@@ -63,7 +63,32 @@
     <div class="info"><span>Address</span><b>Bab El Louk, Downtown Cairo, Egypt</b></div>
   </div>
   <p class="muted" style="margin-top:26px;max-width:70ch">Osha Trade is an authorised Uniview (UNV) distributor and supplies CCTV cameras and security systems to dealers, distributors and contractors. Prices are sent as a written quotation on WhatsApp, based on the models and quantities you ask for.</p>
-  <p style="margin-top:22px"><a class="btn btn-primary" href="https://wa.me/201015777945" target="_blank" rel="noopener">Ask for a price on WhatsApp</a></p>
+  <form class="ask-form" id="en-ask-form" style="margin-top:26px;max-width:520px">
+    <div class="field"><label for="en-name">Name</label><input id="en-name" type="text" placeholder="Your name or shop name" autocomplete="name"></div>
+    <div class="field"><label for="en-phone">Mobile number</label><input id="en-phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" autocomplete="tel"><span class="field-err" id="en-phone-err"></span></div>
+    <div class="field"><label for="en-msg">What do you need?</label><textarea id="en-msg" rows="3" placeholder="For example: price for 8 x IPC2125LB and an NVR301-08S3"></textarea></div>
+    <button class="btn btn-primary" id="en-ask" type="button">Send on WhatsApp</button>
+    <p class="small muted" style="margin-top:10px">Opens WhatsApp with the message already written. No online payment.</p>
+  </form>
+  <script>
+  (function(){
+    var b=document.getElementById('en-ask'); if(!b) return;
+    b.addEventListener('click', function(){
+      var g=function(id){var e=document.getElementById(id);return e?e.value.trim():'';};
+      var name=g('en-name'), phone=g('en-phone'), msg=g('en-msg'), err=document.getElementById('en-phone-err');
+      var digits=phone.replace(/[^0-9]/g,'');
+      var ok=/^(20)?01[0-9]{9}$/.test(digits)||/^01[0-9]{9}$/.test(digits);
+      if(err) err.textContent = ok ? '' : 'Enter a valid Egyptian mobile number — 11 digits starting 01';
+      if(!ok){ return; }
+      var L=['Message from the Osha Trade website','', 'Name: '+(name||'—'), 'Mobile: '+phone];
+      if(msg){ L.push(''); L.push('Needs: '+msg); }
+      L.push(''); L.push('Please send price and availability — thank you.');
+      window.open('https://wa.me/201015777945?text='+encodeURIComponent(L.join('
+')),'_blank');
+    });
+  })();
+  </script>
+  <p style="margin-top:22px"><a class="btn btn-ghost" href="https://wa.me/201015777945" target="_blank" rel="noopener">Or open WhatsApp directly</a></p>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -86,6 +111,6 @@
   </div>
   <div class="foot-bot"><span>© 2026 Osha Trade</span><span>Prices on request — we reply with a written quotation.</span></div>
 </div></footer>
-<script src="/assets/app.js?v=57fc1975"></script>
+<script src="/assets/app.js?v=a5d11519"></script>
 </body>
 </html>

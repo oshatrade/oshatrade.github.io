@@ -853,3 +853,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 /* two equal product columns on phones: minmax(0,1fr) so a wide chip row cannot stretch a column */
 .grid-models>*{min-width:0}
 @media (max-width:700px){ .grid-models{grid-template-columns:repeat(2,minmax(0,1fr))} }
+
+/* a product name is never clipped: it wraps to as many lines as it needs */
+.model-card .model-name{display:block;-webkit-line-clamp:none;overflow:visible;min-height:0}

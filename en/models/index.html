@@ -8,7 +8,7 @@
 <meta name="robots" content="index,follow">
 <link rel="alternate" hreflang="en" href="https://oshatrade.github.io/en/">
 <link rel="icon" href="/assets/img/favicon.png">
-<link rel="stylesheet" href="/assets/style.css?v=57fc1975">
+<link rel="stylesheet" href="/assets/style.css?v=a5d11519">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-8SKZP9GCFP"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-8SKZP9GCFP');</script>
 
@@ -31,7 +31,7 @@
       <a href="/models/">All models</a>
       <a href="/contact/">Contact</a>
     </nav>
-    <form class="searchbox" action="/models/" method="get" role="search">
+    <form class="searchbox" action="/en/models/" method="get" role="search">
       <input type="search" name="q" placeholder="Model code — e.g. IPC2315" aria-label="Search by model code">
       <button type="submit" aria-label="Search">Search</button>
     </form>
@@ -57,8 +57,9 @@
 <section class="block" style="border-bottom:0"><div class="wrap">
   <nav class="crumbs"><a href="/en/">Home</a><span>/</span><span>All models</span></nav>
   <div class="page-head"><h1>All models</h1><p>57 models across 4 brands. Prices are quoted on WhatsApp.</p></div>
+  <div class="filterbar"><input id="model-filter" type="search" placeholder="Model code, name or brand…" aria-label="Filter models"></div>
   <p class="small muted" style="margin:0 0 18px">Model pages carry the manufacturer spec sheet in Arabic for now; the English spec pages are being prepared. Prices are quoted on WhatsApp.</p>
-  <div class="grid grid-models"><article class="card model-card">
+  <div class="grid grid-models" id="en-models"><article class="card model-card" data-s="ac10 ac10 ac1200 wireless dual band router mercusys routers">
   <div class="model-media"><img class="blend" src="/assets/img/ac10.webp" alt="AC10 AC1200 Wireless Dual Band Router" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">AC10</div>
@@ -67,7 +68,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/routers/ac10/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mc200 mc200 pan/tilt home security wi-fi camera mercusys cameras">
   <div class="model-media"><img class="blend" src="/assets/img/mc200.webp" alt="MC200 Pan/Tilt Home Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MC200</div>
@@ -76,7 +77,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/cameras/mc200/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mc210 mc210 pan/tilt home security wi-fi camera mercusys cameras">
   <div class="model-media"><img class="blend" src="/assets/img/mc210.webp" alt="MC210 Pan/Tilt Home Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MC210</div>
@@ -85,7 +86,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/cameras/mc210/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mc500 mc500 outdoor pan/tilt security wi-fi camera mercusys cameras">
   <div class="model-media"><img class="blend" src="/assets/img/mc500.webp" alt="MC500 Outdoor Pan/Tilt Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MC500</div>
@@ -94,7 +95,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/cameras/mc500/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mc510 mc510 outdoor pan/tilt security wi-fi camera mercusys cameras">
   <div class="model-media"><img class="blend" src="/assets/img/mc510.webp" alt="MC510 Outdoor Pan/Tilt Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MC510</div>
@@ -103,7 +104,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/cameras/mc510/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ms110p ms110p 10-port 10/100mbps desktop switch with 8-port poe+ mercusys switches">
   <div class="model-media"><img class="blend" src="/assets/img/ms110p.webp" alt="MS110P 10-Port 10/100Mbps Desktop Switch with 8-Port PoE+" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MS110P</div>
@@ -112,7 +113,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/switches/ms110p/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ms106lp ms106lp 6-port 10/100mbps desktop switch with 4-port poe+ mercusys switches">
   <div class="model-media"><img class="blend" src="/assets/img/ms106lp.webp" alt="MS106LP 6-Port 10/100Mbps Desktop Switch with 4-Port PoE+" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MS106LP</div>
@@ -121,7 +122,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/switches/ms106lp/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ms105g ms105g 5-port 10/100/1,000 mbps desktop switch mercusys switches">
   <div class="model-media"><img class="blend" src="/assets/img/ms105g.webp" alt="MS105G 5-Port 10/100/1,000 Mbps Desktop Switch" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MS105G</div>
@@ -130,7 +131,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/switches/ms105g/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ms105gp ms105gp 5-port gigabit desktop switch with 4-port poe+ mercusys switches">
   <div class="model-media"><img class="blend" src="/assets/img/ms105gp.webp" alt="MS105GP 5-Port Gigabit Desktop Switch with 4-Port PoE+" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MS105GP</div>
@@ -139,7 +140,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/switches/ms105gp/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ms108gp ms108gp 8-port gigabit desktop switch with 7-port poe+ mercusys switches">
   <div class="model-media"><img class="blend" src="/assets/img/ms108gp.webp" alt="MS108GP 8-Port Gigabit Desktop Switch with 7-Port PoE+" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MS108GP</div>
@@ -148,7 +149,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/switches/ms108gp/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mw150us mw150us n150 wireless nano usb adapter mercusys adapters">
   <div class="model-media"><img class="blend" src="/assets/img/mw150us.webp" alt="MW150US N150 Wireless Nano USB Adapter" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MW150US</div>
@@ -157,7 +158,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/mercusys/adapters/mw150us/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c210 tapo c210 pan/tilt home security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c210.webp" alt="Tapo C210 Pan/Tilt Home Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C210</div>
@@ -166,7 +167,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c210/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c211 tapo c211 pan/tilt home security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c211.webp" alt="Tapo C211 Pan/Tilt Home Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C211</div>
@@ -175,7 +176,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c211/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c216 tapo c216 indoor/outdoor home security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c216.webp" alt="Tapo C216 Indoor/Outdoor Home Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C216</div>
@@ -184,7 +185,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c216/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c310 tapo c310 outdoor security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c310.webp" alt="Tapo C310 Outdoor Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C310</div>
@@ -193,7 +194,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c310/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c320ws tapo c320ws outdoor security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c320ws.webp" alt="Tapo C320WS Outdoor Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C320WS</div>
@@ -202,7 +203,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c320ws/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c500 tapo c500 outdoor pan/tilt security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c500.webp" alt="Tapo C500 Outdoor Pan/Tilt Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C500</div>
@@ -211,7 +212,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c500/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c510w tapo c510w outdoor pan/tilt security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c510w.webp" alt="Tapo C510W Outdoor Pan/Tilt Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C510W</div>
@@ -220,7 +221,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c510w/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tapo c520ws tapo c520ws outdoor pan/tilt security wi-fi camera tplink tapo-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/tapo-c520ws.webp" alt="Tapo C520WS Outdoor Pan/Tilt Security Wi-Fi Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">Tapo C520WS</div>
@@ -229,7 +230,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/tapo-cameras/tapo-c520ws/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="td-w9960 td-w9960 300mbps wireless n vdsl/adsl modem router tplink routers">
   <div class="model-media"><img class="blend" src="/assets/img/tplink-td-w9960.webp" alt="TD-W9960 300Mbps Wireless N VDSL/ADSL Modem Router" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">TD-W9960</div>
@@ -238,7 +239,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/routers/td-w9960/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tl-wa850re tl-wa850re 300mbps wi-fi range extender tplink extenders">
   <div class="model-media"><img class="blend" src="/assets/img/tplink-tl-wa850re.webp" alt="TL-WA850RE 300Mbps Wi-Fi Range Extender" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">TL-WA850RE</div>
@@ -247,7 +248,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/extenders/tl-wa850re/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tl-wa855re tl-wa855re 300mbps wi-fi range extender tplink extenders">
   <div class="model-media"><img class="blend" src="/assets/img/tplink-tl-wa855re.webp" alt="TL-WA855RE 300Mbps Wi-Fi Range Extender" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">TL-WA855RE</div>
@@ -256,7 +257,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/extenders/tl-wa855re/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tl-wn722n tl-wn722n 150mbps high gain wireless usb adapter tplink adapters">
   <div class="model-media"><img class="blend" src="/assets/img/tplink-tl-wn722n.webp" alt="TL-WN722N 150Mbps High Gain Wireless USB Adapter" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">TL-WN722N</div>
@@ -265,7 +266,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/adapters/tl-wn722n/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="tl-wn725n tl-wn725n 150mbps wireless n nano usb adapter tplink adapters">
   <div class="model-media"><img class="blend" src="/assets/img/tplink-tl-wn725n.webp" alt="TL-WN725N 150Mbps Wireless N Nano USB Adapter" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">TL-WN725N</div>
@@ -274,7 +275,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/tplink/adapters/tl-wn725n/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc2315le-adf40km-wp 5mp colorhunter fixed bullet ip camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc2315le.webp" alt="5MP ColorHunter Fixed Bullet IP Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC2315LE-ADF40KM-WP</div>
@@ -283,7 +284,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc2315le-adf40km-wp/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc2125lb-af40k-a2 5mp fixed ir bullet network camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc2125lb.webp" alt="5MP Fixed IR Bullet Network Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC2125LB-AF40K-A2</div>
@@ -292,7 +293,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc2125lb-af40k-a2/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc2125lb-af40k-dl 5mp fixed dual-light bullet network camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc2125lb-af40k-dl.webp" alt="5MP Fixed Dual-light Bullet Network Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC2125LB-AF40K-DL</div>
@@ -301,7 +302,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc2125lb-af40k-dl/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc2122lb-af40-eco 2mp mini fixed ir bullet network camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc2122lb-af40-eco.webp" alt="2MP Mini Fixed IR Bullet Network Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC2122LB-AF40-ECO</div>
@@ -310,7 +311,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc2122lb-af40-eco/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc2122lb-af40-dl-eco 2mp fixed dual-light bullet network camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc2122lb-af40-dl-eco.webp" alt="2MP Fixed Dual-light Bullet Network Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC2122LB-AF40-DL-ECO</div>
@@ -319,7 +320,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc2122lb-af40-dl-eco/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc3615lb-af28k-dl2 5mp fixed dual-light turret network camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc3615lb-af28k-dl2.webp" alt="5MP Fixed Dual-light Turret Network Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC3615LB-AF28K-DL2</div>
@@ -328,7 +329,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc3615lb-af28k-dl2/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="ipc3625le-adf28k-wp 5mp colorhunter fixed eyeball network camera uniview ip-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/ipc3625le-adf28k-wp.webp" alt="5MP ColorHunter Fixed Eyeball Network Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">IPC3625LE-ADF28K-WP</div>
@@ -337,7 +338,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/ip-cameras/ipc3625le-adf28k-wp/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-t115-f28 5mp fixed ir turret analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-t115-f28.webp" alt="5MP Fixed IR Turret Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-T115-F28</div>
@@ -346,7 +347,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-t115-f28/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-t112-f28-x 2mp fixed ir turret analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-t112-f28-x.webp" alt="2MP Fixed IR Turret Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-T112-F28-X</div>
@@ -355,7 +356,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-t112-f28-x/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-t112-af28 2mp fixed ir turret analog camera with audio uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-t112-af28.webp" alt="2MP Fixed IR Turret Analog Camera with Audio" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-T112-AF28</div>
@@ -364,7 +365,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-t112-af28/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-b112-af40 2mp fixed ir bullet analog camera with audio uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-b112-af40.webp" alt="2MP Fixed IR Bullet Analog Camera with Audio" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-B112-AF40</div>
@@ -373,7 +374,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-b112-af40/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-b112-f40-x 2mp fixed ir bullet analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-b112-f40-x.webp" alt="2MP Fixed IR Bullet Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-B112-F40-X</div>
@@ -382,7 +383,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-b112-f40-x/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-b112-f40-w-x 2mp fixed white-light bullet analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-b112-f40-w-x.webp" alt="2MP Fixed White-light Bullet Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-B112-F40-W-X</div>
@@ -391,7 +392,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-b112-f40-w-x/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-b115-f40 5mp fixed ir bullet analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-b115-f40.webp" alt="5MP Fixed IR Bullet Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-B115-F40</div>
@@ -400,7 +401,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-b115-f40/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-b115-f40-w 5mp fixed white-light bullet analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-b115-f40-w.webp" alt="5MP Fixed White-light Bullet Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-B115-F40-W</div>
@@ -409,7 +410,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-b115-f40-w/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="uac-t115-f28-w-x 5mp fixed white-light turret analog camera uniview hd-cameras">
   <div class="model-media"><img class="blend" src="/assets/img/uac-t115-f28-w-x.webp" alt="5MP Fixed White-light Turret Analog Camera" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">UAC-T115-F28-W-X</div>
@@ -418,7 +419,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/hd-cameras/uac-t115-f28-w-x/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="nvr304-32b-iq 32-channel network video recorder uniview nvr">
   <div class="model-media"><img class="blend" src="/assets/img/nvr304.webp" alt="32-Channel Network Video Recorder" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">NVR304-32B-IQ</div>
@@ -427,7 +428,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/nvr/nvr304-32b-iq/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="nvr301-16s3 16-channel 1-sata network video recorder uniview nvr">
   <div class="model-media"><img class="blend" src="/assets/img/nvr301-16s3.webp" alt="16-Channel 1-SATA Network Video Recorder" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">NVR301-16S3</div>
@@ -436,7 +437,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/nvr/nvr301-16s3/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="nvr301-08s3 8-channel 1-sata network video recorder uniview nvr">
   <div class="model-media"><img class="blend" src="/assets/img/nvr301-08s3.webp" alt="8-Channel 1-SATA Network Video Recorder" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">NVR301-08S3</div>
@@ -445,7 +446,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/nvr/nvr301-08s3/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="xvr301-04f 4-channel hybrid dvr uniview xvr">
   <div class="model-media"><img class="blend" src="/assets/img/xvr301-04f.webp" alt="4-Channel Hybrid DVR" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">XVR301-04F</div>
@@ -454,7 +455,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/xvr/xvr301-04f/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="xvr301-08f 8-channel hybrid dvr uniview xvr">
   <div class="model-media"><img class="blend" src="/assets/img/xvr301-08f.webp" alt="8-Channel Hybrid DVR" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">XVR301-08F</div>
@@ -463,7 +464,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/xvr/xvr301-08f/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="xvr301-16g3 16-channel 5mp hybrid dvr uniview xvr">
   <div class="model-media"><img class="blend" src="/assets/img/xvr301-16g3.webp" alt="16-Channel 5MP Hybrid DVR" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">XVR301-16G3</div>
@@ -472,7 +473,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/uniview/xvr/xvr301-16g3/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="k50 pro k50 pro fingerprint time attendance terminal zkteco time-attendance">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-k50-pro.webp" alt="K50 Pro Fingerprint Time Attendance Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">K50 PRO</div>
@@ -481,7 +482,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/time-attendance/k50-pro/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="k60 pro (wifi) k60 pro fingerprint time attendance terminal (wi-fi) zkteco time-attendance">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-k60-pro.webp" alt="K60 Pro Fingerprint Time Attendance Terminal (Wi-Fi)" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">K60 Pro (WIFI)</div>
@@ -490,7 +491,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/time-attendance/k60-pro-wifi/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mb2000 mb2000 multi-biometric access control terminal zkteco access-control">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-mb2000.webp" alt="MB2000 Multi-Biometric Access Control Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MB2000</div>
@@ -499,7 +500,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/access-control/mb2000/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mb5000 mb5000 multi-biometric access control terminal zkteco access-control">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-mb5000.webp" alt="MB5000 Multi-Biometric Access Control Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MB5000</div>
@@ -508,7 +509,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/access-control/mb5000/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mb6000 id mb6000 multi-biometric access control terminal (id) zkteco access-control">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-mb6000.webp" alt="MB6000 Multi-Biometric Access Control Terminal (ID)" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MB6000 ID</div>
@@ -517,7 +518,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/access-control/mb6000-id/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mb1000 mb1000 multi-biometric access control terminal zkteco access-control">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-mb1000.webp" alt="MB1000 Multi-Biometric Access Control Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MB1000</div>
@@ -526,7 +527,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/access-control/mb1000/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="mb20-vl id mb20-vl visible light face &amp; fingerprint terminal (id) zkteco access-control">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-mb20-vl.webp" alt="MB20-VL Visible Light Face &amp; Fingerprint Terminal (ID)" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">MB20-VL ID</div>
@@ -535,7 +536,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/access-control/mb20-vl-id/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="k20 pro id k20 pro fingerprint time attendance terminal (id) zkteco time-attendance">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-k20-pro.webp" alt="K20 Pro Fingerprint Time Attendance Terminal (ID)" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">K20 Pro ID</div>
@@ -544,7 +545,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/time-attendance/k20-pro-id/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="lx15 lx15 fingerprint time attendance terminal zkteco time-attendance">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-lx15.webp" alt="LX15 Fingerprint Time Attendance Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">LX15</div>
@@ -553,7 +554,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/time-attendance/lx15/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="lx17 lx17 fingerprint time attendance terminal zkteco time-attendance">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-lx17.webp" alt="LX17 Fingerprint Time Attendance Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">LX17</div>
@@ -562,7 +563,7 @@
     <div class="price price-ask">Price on request</div>
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/time-attendance/lx17/">Full specifications</a></div>
   </div>
-</article><article class="card model-card">
+</article><article class="card model-card" data-s="lx90 lx90 fingerprint time attendance terminal zkteco time-attendance">
   <div class="model-media"><img class="blend" src="/assets/img/zkteco-lx90.webp" alt="LX90 Fingerprint Time Attendance Terminal" loading="lazy" decoding="async"></div>
   <div class="model-body">
     <div class="model-code">LX90</div>
@@ -572,7 +573,21 @@
     <div class="model-actions"><a class="btn btn-ghost btn-sm" href="/b/zkteco/time-attendance/lx90/">Full specifications</a></div>
   </div>
 </article></div>
+  <p class="small muted" id="en-none" style="display:none;margin-top:16px">No model matches that. Try the model code, or ask us on WhatsApp.</p>
 </div></section>
+<script>
+(function(){
+  var q=document.getElementById('model-filter'), grid=document.getElementById('en-models'),
+      items=[].slice.call(grid.children), none=document.getElementById('en-none');
+  var pre=new URLSearchParams(location.search).get('q'); if(pre){q.value=pre;}
+  function run(){
+    var v=(q.value||'').trim().toLowerCase(), shown=0;
+    items.forEach(function(el){var hit=!v||(el.getAttribute('data-s')||'').indexOf(v)>-1;el.style.display=hit?'':'none';if(hit)shown++;});
+    if(none) none.style.display=shown?'none':'block';
+  }
+  q.addEventListener('input',run); run();
+})();
+</script>
 </main>
 <footer><div class="wrap">
   <div class="foot-grid">
@@ -594,6 +609,6 @@
   </div>
   <div class="foot-bot"><span>© 2026 Osha Trade</span><span>Prices on request — we reply with a written quotation.</span></div>
 </div></footer>
-<script src="/assets/app.js?v=57fc1975"></script>
+<script src="/assets/app.js?v=a5d11519"></script>
 </body>
 </html>
